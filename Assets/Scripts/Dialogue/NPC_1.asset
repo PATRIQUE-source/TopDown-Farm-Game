@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f757240d38799f42882feadf9b975dc, type: 3}
+  m_Name: NPC_1
+  m_EditorClassIdentifier: 
+  actor: {fileID: 6743275558651393831, guid: 5eb6cbbaa73b14b419b0a77f6b1ba701, type: 3}
+  speakerSprite: {fileID: 0}
+  sentence: 
+  dialogues:
+  - actorName: Jackie
+    profile: {fileID: -1940738496428130850, guid: 2079a1e49b0dc73468cce6ef30a1d4ad, type: 3}
+    language:
+      portuguese: O tempo voa.
+      english: Time flies.
+      spanish: El tiempo vuela.
+  - actorName: Jackie
+    profile: {fileID: -1940738496428130850, guid: 2079a1e49b0dc73468cce6ef30a1d4ad, type: 3}
+    language:
+      portuguese: "Ao contr\xE1rio do castelo, a est\xE1tua do her\xF3i permanece
+        de p\xE9."
+      english: Unilke the Castle, the Hero Statue remains standing.
+      spanish: "A diferencia del castillo, la estatua del h\xE9roe permanece en pie."
+  - actorName: Jackie
+    profile: {fileID: -1940738496428130850, guid: 2079a1e49b0dc73468cce6ef30a1d4ad, type: 3}
+    language:
+      portuguese: Parece que foi ontem que este reino vivia em paz e prosperidade.
+      english: It feels like yesterday, that this realm lived in peace and prosperity
+      spanish: "Parece que fue ayer que este reino viv\xEDa en paz y prosperidad."
+  - actorName: Jackie
+    profile: {fileID: -1940738496428130850, guid: 2079a1e49b0dc73468cce6ef30a1d4ad, type: 3}
+    language:
+      portuguese: "Agora, a maioria das coisas s\xE3o cinzas e escombros."
+      english: Now, most things are ashes and debris.
+      spanish: "Ahora la mayor\xEDa de las cosas son cenizas y escombros."
+  - actorName: Jackie
+    profile: {fileID: -1940738496428130850, guid: 2079a1e49b0dc73468cce6ef30a1d4ad, type: 3}
+    language:
+      portuguese: "O que voc\xEA faz aqui, jovem?"
+      english: What are you doing here, Lad?
+      spanish: "\xBFQu\xE9 haces aqu\xED, jovencito?"
+  - actorName: "Her\xF3i"
+    profile: {fileID: 8641920505573367349, guid: 7040f19ce68a9d74b8bdd76e09e00164, type: 3}
+    language:
+      portuguese: "S\xF3 estou de passagem."
+      english: "I\xB4m only passing by."
+      spanish: Solo estoy de paso.
+  - actorName: Jackie
+    profile: {fileID: -1940738496428130850, guid: 2079a1e49b0dc73468cce6ef30a1d4ad, type: 3}
+    language:
+      portuguese: Cuidado.
+      english: Be careful.
+      spanish: Cuidarse.
+  - actorName: Jackie
+    profile: {fileID: -1940738496428130850, guid: 2079a1e49b0dc73468cce6ef30a1d4ad, type: 3}
+    language:
+      portuguese: "Este lugar \xE9 mais perigoso do que parece."
+      english: This place is more dangerous than it looks.
+      spanish: "Este lugar es m\xE1s peligroso de lo que parece."
